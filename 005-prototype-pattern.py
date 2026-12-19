@@ -29,6 +29,6 @@ car = Car()
 prototype = Prototype()
 prototype.register_object('gtr', car)
 
-c1 = prototype.clone('gtr')
+car1 = prototype.clone('gtr')
 
-print(c1)
+print(car1)
